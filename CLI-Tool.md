@@ -16,7 +16,7 @@ $ source venv/bin/activate
 ```
 4) Use the `setup.py` file to create a Python executable (Python egg) 
 ```bash
-$ python setup.py develop
+$ python3 setup.py develop
 ```
 The above command will automatically create an egg for use in development mode with correct symlinks. This means that you can now use the "dnikma database integrity" CLI-command shortcut, `dic` directly from within the virtual environment like so:
 5) Achieve a hello world
