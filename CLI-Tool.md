@@ -6,7 +6,7 @@ This wiki page describes the most important details, along with how to initializ
 1) Clone the repo and CD to the root of the folder (`dnikma-thesis-2021/`)
 2) Create a Python virtual environment (venv)
 ```bash
-$ python3 -m venv
+$ python3 -m venv venv
 ```
 **NB: You must repeat the following step (3) every time you open a new terminal instance**
 
