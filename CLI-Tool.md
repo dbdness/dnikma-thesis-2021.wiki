@@ -10,7 +10,7 @@ $ python3 -m venv venv
 ```
 **NB: You must repeat the following step (3) every time you open a new terminal instance**
 
-3) Activate the environment. 
+3) Activate the environment
 ```bash
 $ source venv/bin/activate
 ```
@@ -20,13 +20,21 @@ $ python3 setup.py develop
 ```
 The above command will automatically create an egg for use in development mode with correct symlinks. This means that you can now use the "dnikma database integrity" CLI-command shortcut, `dic` directly from within the virtual environment like so:
 
-5) Achieve a hello world
+5) Achieve a hello world (will show the basic `--help` screen with information on commands and flags
 ```bash
 $ dic
 Hello, CLI!
 ```
 
-Something neat about a symlinked egg approach such as this; any changes you make in the source code, the symlink will apply that as soon as the file is saved. So any changes in the source code will be reflected directly whenever you run the `dic` command again - no need to "rebuild", or rerun any setup!
+(Something else neat about a symlinked egg approach such as this; any changes you make in the source code, the symlink will apply that as soon as the file is saved. So any changes in the source code will be reflected directly whenever you run the `dic` command again - no need to "rebuild", or rerun any setup!)
+
+
+6) Try running the `about` command to see some magic
+```bash
+$ dic about
+```
+
+7) Try running some of the other available commands shown under the "Commands" section on the `dic --help` page.
 
 ## Important Elements
 ### Click
