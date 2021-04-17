@@ -23,7 +23,6 @@ The above command will automatically create an egg for use in development mode w
 5) Achieve a hello world (will show the basic `--help` screen with information on commands and flags)
 ```bash
 $ dic
-Hello, CLI!
 ```
 
 (Something else neat about a symlinked egg approach such as this; any changes you make in the source code, the symlink will apply that as soon as the file is saved. So any changes in the source code will be reflected directly whenever you run the `dic` command again - no need to "rebuild", or rerun any setup!)
