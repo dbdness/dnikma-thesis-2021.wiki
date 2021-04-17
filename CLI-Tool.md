@@ -38,4 +38,7 @@ $ dic about
 
 ## Important Elements
 ### Click
-Click is a library that helps reduce boilerplate, and supplies some neat functionality, when building CLI-based Python programs.
+Click is a library that helps reduce boilerplate, and supplies some neat functionality out of the box, when building CLI-based Python programs.
+For example, available flags, available commands and help "menus" are achieved under the hood with minimal boilerplate.
+
+Check out the `connect.py` or `pfkd.py` module files for an example.
