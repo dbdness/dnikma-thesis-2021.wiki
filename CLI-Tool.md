@@ -25,7 +25,7 @@ The above command will automatically create an egg for use in development mode w
 $ dic
 ```
 
-(Something else neat about a symlinked egg approach such as this; any changes you make in the source code, the symlink will apply that as soon as the file is saved. So any changes in the source code will be reflected directly whenever you run the `dic` command again - no need to "rebuild", or rerun any setup!)
+(Something else neat about a symlinked egg approach such as this; any changes you make in the source code, the symlink will apply that automatically as soon as the file is saved. So any changes in the source code will be reflected directly whenever you run the `dic` command again - no need to "rebuild", or rerun any setup!)
 
 
 6) Try running the `about` command to see some magic
