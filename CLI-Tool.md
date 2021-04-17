@@ -10,7 +10,7 @@ $ python3 -m venv venv
 ```
 **NB: You must repeat the following step (3) every time you open a new terminal instance**
 
-3) Activate the environment
+3) Activate the environment for the current terminal instance
 ```bash
 $ source venv/bin/activate
 ```
