@@ -20,7 +20,7 @@ $ python3 setup.py develop
 ```
 The above command will automatically create an egg for use in development mode with correct symlinks and satisfied project dependencies. This means that you can now use the "dnikma database integrity" CLI-command shortcut I've made, `dic` directly from within the virtual environment like so:
 
-5) Achieve a hello world (will show the basic `--help` screen with information on commands and flags)
+5) Enter the interactive shell
 ```bash
 $ dic
 ```
@@ -28,18 +28,18 @@ $ dic
 (Something else neat about a symlinked egg approach such as this; any changes you make in the source code, the symlink will apply that automatically as soon as the file is saved. So any changes in the source code will be reflected directly whenever you run the `dic` command again - no need to "rebuild", or rerun any setup!)
 
 
-6) Try running the `about` command to see some magic
+6) Try running the `about` command from within the interactive shell to see some magic (notice the autocomplete)
 ```bash
-$ dic about
+$ about
 ```
 
-7) Try running some of the other available commands shown under the "Commands" section on the `dic --help` page.
+7) Try running some of the other available commands shown under the top "Commands" section on the `help`/`?` page.
 
 ## Important Elements
-### Click
-Click is a library that helps reduce boilerplate, and supplies some neat functionality out of the box, when building CLI-based Python programs.
+### Nubia
+[Nubia](https://github.com/facebookincubator/python-nubia) is a library that helps reduce boilerplate, and supplies some neat functionality out of the box, when building interactive/CLI hybrid-based Python programs.
 For example, available flags, available commands and help "menus" are achieved under the hood with minimal boilerplate.
 
 Check out the annotations and implementations in the `connect.py` or `pfkd.py` module files for an example.
 
-Click documentation can be found here: https://click.palletsprojects.com/en/7.x/
+Only drawback of Nubia is its scarce documentation. However, the [Getting Started](https://github.com/facebookincubator/python-nubia/blob/master/GETTING_STARTED.md) page and [Example](https://github.com/facebookincubator/python-nubia/tree/master/example) do provide some inspiration. 
