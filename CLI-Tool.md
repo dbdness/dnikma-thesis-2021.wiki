@@ -43,3 +43,8 @@ For example, available flags, available commands and help "menus" are achieved u
 Check out the annotations and implementations in the `connect.py` or `pfkd.py` module files for an example.
 
 Only drawback of Nubia is its scarce documentation. However, the [Getting Started](https://github.com/facebookincubator/python-nubia/blob/master/GETTING_STARTED.md) page and [Example](https://github.com/facebookincubator/python-nubia/tree/master/example) do provide some inspiration. 
+
+### MySQL Connector/Python
+Official MySQL driver for Python, used for connecting and querying a specified MySQL connection.
+- [GitHub](https://github.com/mysql/mysql-connector-python)
+- [MySQL Docs](https://dev.mysql.com/doc/connector-python/en/)
