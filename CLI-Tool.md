@@ -14,11 +14,11 @@ $ python3 -m venv venv
 ```bash
 $ source venv/bin/activate
 ```
-4) Use `pip` and the `setup.py` file to create a symlinked, editable Python executable (Python egg) 
+4) Use `pip` to create a symlinked, editable Python executable (Python egg). `pip` will use the `setup.py` file to satisfy dependencies and create an entry-point for the program
 ```bash
 $ pip install -e .
 ```
-The above command will automatically create an egg for use in development mode with correct symlinks and satisfied project dependencies. This means that you can now use the "dnikma database integrity" CLI-command shortcut I've made, `dic` directly from within the virtual environment like so:
+The above command will automatically create an egg for use in development mode with correct symlinks and satisfied project dependencies. This means that you can now use the "dnikma database integrity" CLI-command shortcut I've made, `dic`, directly from within the virtual environment like so:
 
 5) Enter the interactive shell
 ```bash
