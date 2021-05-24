@@ -1,5 +1,5 @@
 # Norhwind
-#### Initializing MySQL Northwind "no_fk" Subset Test Database Locally
+#### Initializing MySQL Northwind Subset Test Database Locally
 1) Clone this repository (and pull latest changes)
 2) From a terminal, log in to the local MySQL instance:
 ```bash
