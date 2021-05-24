@@ -1,7 +1,7 @@
 # Norhwind
 #### Initializing MySQL Northwind Subset Test Database Locally
-1) Clone the repository
-2) Log in to the local MySQL instance:
+1) Clone this repository (and pull latest changes)
+2) From a terminal, log in to the local MySQL instance:
 ```bash
 $ mysql -u root
 ```
@@ -12,9 +12,9 @@ mysql> source path/to/script/northwind-nofks-setup.sql;
 
 # MySQL Employees
 #### Initializing MySQL Employees Subset Test Database Locally
-1) [Zip download](https://github.com/datacharmer/test_db/archive/refs/heads/master.zip) the official MySQL Employees database from the [GitHub repository](https://github.com/datacharmer/test_db)
-2) Unzip the archive and `cd` into it
-3) Run the following command to load the dataset into a local instance:
+1) Clone this repository (and pull latest changes)
+2) From a terminal, `cd` into the `infrastructure/mysql-employees` folder
+3) Run the following command to load the dataset into the local MySQL instance:
 ```bash
-$ mysql -u root -t < employees.sql
+$ mysql -u root -t < employees-dic-modified.sql
 ```
