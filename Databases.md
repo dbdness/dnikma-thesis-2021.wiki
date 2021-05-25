@@ -10,11 +10,11 @@ $ mysql -u root
 mysql> source path/to/repo/infrastructure/norhwind/northwind-nofks-setup.sql;
 ```
 
-# MySQL Employees
-#### Initializing MySQL Employees Subset Test Database Locally
+# MySQL Sakila
+#### Initializing the modified MySQL Sakila Test Database Locally
 1) Clone this repository (and pull latest changes)
-2) From a terminal, `cd` into the `infrastructure/mysql-employees` folder
+2) From a terminal, `cd` into the `infrastructure/sakila` folder
 3) Run the following command to load the dataset into the local MySQL instance:
 ```bash
-$ mysql -u root -t < employees-dic-modified.sql
+$  mysql -u root -t < sakila-dic-schema.sql && mysql -u root -t < sakila-dic-data.sql
 ```
